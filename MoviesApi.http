@@ -1,0 +1,33 @@
+@MoviesApi_HostAddress = http://localhost:5230
+
+### GET / - Приветствие
+GET {{MoviesApi_HostAddress}}/
+Accept: application/json
+
+### GET /api/data - Все фильмы ( Основной endpoint задания 4.a)
+GET {{MoviesApi_HostAddress}}/api/data
+Accept: application/json
+
+### GET /api/movies - Краткий список фильмов
+GET {{MoviesApi_HostAddress}}/api/movies
+Accept: application/json
+
+### GET /api/movies/{id} - Фильм по ID (пример: id=1)
+GET {{MoviesApi_HostAddress}}/api/movies/1
+Accept: application/json
+
+### GET /api/movies/genre/{genre} - Фильмы по жанру (пример: Драма)
+GET {{MoviesApi_HostAddress}}/api/movies/genre/Драма
+Accept: application/json
+
+### GET /api/movies/top/{count} - Топ фильмов по рейтингу (пример: топ 3)
+GET {{MoviesApi_HostAddress}}/api/movies/top/3
+Accept: application/json
+
+### GET /api/config - Конфигурация приложения ( Критерий 2: endpoint для настроек)
+GET {{MoviesApi_HostAddress}}/api/config
+Accept: application/json
+
+### GET /api/info - Дополнительная информация
+GET {{MoviesApi_HostAddress}}/api/info
+Accept: application/json
